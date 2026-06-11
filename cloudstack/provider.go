@@ -123,6 +123,7 @@ func Provider() *schema.Provider {
 			"cloudstack_firewall":                       resourceCloudStackFirewall(),
 			"cloudstack_host":                           resourceCloudStackHost(),
 			"cloudstack_instance":                       resourceCloudStackInstance(),
+			"cloudstack_instance_group":                 resourceCloudStackInstanceGroup(),
 			"cloudstack_ipaddress":                      resourceCloudStackIPAddress(),
 			"cloudstack_kubernetes_cluster":             resourceCloudStackKubernetesCluster(),
 			"cloudstack_kubernetes_version":             resourceCloudStackKubernetesVersion(),
